@@ -1,0 +1,27 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# PyCharm / IDE
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Секреты / окружение
+.env
+*.env
+secrets.*
+
+# Claude Code локальные настройки
+.claude/settings.local.json
+
+# ОС
+Thumbs.db
+.DS_Store
