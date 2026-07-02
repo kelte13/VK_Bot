@@ -1,16 +1,24 @@
-# This is a sample Python script.
+"""Точка входа: запуск webhook-сервиса (ТЗ §7, §19).
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+Запуск:  python main.py
+   либо: uvicorn app.ingress.app:app --reload
+"""
+from __future__ import annotations
+
+import uvicorn
+
+from app.config import get_settings
 
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+def main() -> None:
+    settings = get_settings()
+    uvicorn.run(
+        "app.ingress.app:app",
+        host="0.0.0.0",
+        port=8000,
+        log_level=settings.log_level.lower(),
+    )
 
 
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
-
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+if __name__ == "__main__":
+    main()

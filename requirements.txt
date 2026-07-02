@@ -1,0 +1,22 @@
+# --- Ядро (обязательное, ставится и работает офлайн) ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+httpx==0.28.1
+Pillow==11.1.0
+segno==1.6.1
+redis==5.2.1
+structlog==24.4.0
+
+# --- Тесты ---
+pytest==8.3.4
+pytest-asyncio==0.25.2
+
+# --- Опциональные тяжёлые зависимости (обработка фото, мониторинг) ---
+# Ставить по необходимости, код работает и без них (мягкие импорты):
+# opencv-python-headless==4.11.0.86   # детекция лица / DNN
+# mediapipe==0.10.20                  # face detection/alignment
+# rembg==2.0.60                       # удаление фона (U2Net)
+# sentry-sdk==2.19.2                  # error tracking
+# boto3==1.35.90                      # S3 / Yandex Object Storage

@@ -19,6 +19,9 @@ __pycache__/
 *.env
 secrets.*
 
+# Локальные артефакты (фото, карточки, демо)
+var/
+
 # Claude Code локальные настройки
 .claude/settings.local.json
 

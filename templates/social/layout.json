@@ -1,0 +1,10 @@
+{
+  "size": [1080, 1350],
+  "bg_color": "#0F1C3F",
+  "photo":   {"x": 70,  "y": 90,   "w": 940, "h": 700, "radius": 28, "fit": "cover"},
+  "text":    {"x": 70,  "y": 820,  "w": 940, "h": 300, "font": "brand.ttf",
+              "size": 48, "color": "#FFFFFF", "align": "left", "line_gap": 10},
+  "hashtag": {"x": 70,  "y": 1150, "font": "brand.ttf", "size": 54, "color": "#FF7A00"},
+  "link":    {"x": 70,  "y": 1245, "font": "brand.ttf", "size": 24, "color": "#B8C4E0"},
+  "qr":      {"x": 860, "y": 1150, "w": 150}
+}
